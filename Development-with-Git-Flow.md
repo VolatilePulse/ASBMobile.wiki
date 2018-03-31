@@ -1,4 +1,3 @@
-# Development with Git Flow
 ASBMobile is developed using the gitflow branching strategies. For reference, check <https://github.com/petervanderdoes/gitflow-avh>.
 
 Generally this means development work occurs on the  `develop` branch. Larger features can be isolated on feature branches using the `git flow feature` commands, while releases are handled nicely using `git flow release`.
