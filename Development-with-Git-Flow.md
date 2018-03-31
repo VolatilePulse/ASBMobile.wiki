@@ -2,6 +2,12 @@ ASBMobile is developed using the gitflow branching strategies. For reference, ch
 
 Generally this means development work occurs on the  `develop` branch. Larger features can be isolated on feature branches using the `git flow feature` commands, while releases are handled nicely using `git flow release`.
 
+## Getting started
+To enable working with gitflow you need to initialise it. With a fresh, up-to-date clone, run:
+```sh
+> git flow init -d
+```
+
 ## Working on feature branches
 Small work items can be done directly on the `develop` branch. Larger work items that might take some time should be done on a new feature branch. These instructions show how to work using a feature branch called `add-new-widget-feature`.
 
